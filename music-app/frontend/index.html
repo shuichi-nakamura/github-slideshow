@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MusicXML Harmonizer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/opensheetmusicdisplay@1.8.4/build/opensheetmusicdisplay.min.js"></script>
+</head>
+<body>
+  <main>
+    <h1>MusicXML Harmonizer</h1>
+    <p class="lead">
+      メロディーラインだけの MusicXML ファイルをアップロードすると、
+      対旋律・コード進行・ベースパートを自動生成して追加します。
+    </p>
+
+    <section class="upload-box">
+      <label class="file-label">
+        <input id="file-input" type="file" accept=".xml,.musicxml,.mxl" />
+        <span id="file-name">MusicXML ファイルを選択...</span>
+      </label>
+      <button id="submit-btn" disabled>編曲を生成</button>
+    </section>
+
+    <p id="status" class="status" hidden></p>
+
+    <section id="result-section" hidden>
+      <div class="result-meta">
+        <div><strong>検出されたキー:</strong> <span id="detected-key"></span></div>
+        <div><strong>コード進行:</strong> <span id="chord-progression"></span></div>
+      </div>
+      <button id="download-btn">MusicXML をダウンロード</button>
+      <div id="osmd-container"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
