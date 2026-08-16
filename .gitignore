@@ -2,10 +2,3 @@ _site/
 .sass-cache/
 .jekyll-metadata
 .bundle
-
-# music-app (Python)
-music-app/backend/__pycache__/
-music-app/backend/**/__pycache__/
-music-app/backend/.pytest_cache/
-music-app/backend/venv/
-music-app/backend/.venv/
